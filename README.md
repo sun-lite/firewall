@@ -1,6 +1,6 @@
 ### `change log:` 
-### `Previous month range = 1935`
-### `Current month range = 2204`
+### `(Nov) Previous month range = 2204`
+### `(Dec) Current month range = 2457`
 
 
 
